@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dagster-giky-media-review"
+version = "0.1.0"
+description = "Provide redacted Giky API media task status and a native Dagster readiness check"
+requires-python = ">=3.11"
+dependencies = ["dagster>=1.13.32,<2", "httpx>=0.28,<1"]
+
+[project.urls]
+Homepage = "https://gikyapi.com/"
+Documentation = "https://gikyapi.com/docs/"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dagster_giky_media_review"]
